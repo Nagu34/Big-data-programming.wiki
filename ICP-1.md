@@ -20,10 +20,12 @@ Name: Chilukuri Nagababu
 ### Cloudera Environment Setup.
 
 
+
 ![cloudera-installion-3](https://user-images.githubusercontent.com/15259752/58867456-b22c7900-8677-11e9-9f0d-d9035aa207ab.PNG)
 
 
 > # Excercise.
+
 
 ![image](https://user-images.githubusercontent.com/15259752/58868893-7810a680-867a-11e9-98af-2a18fe0a1cae.png)
 
@@ -33,4 +35,12 @@ by using `hdfs dfs -appendToFile localfile /user/cloudera/nax/new_file.txt`
 
 
 ![cloudera-installion-4](https://user-images.githubusercontent.com/15259752/58867458-b2c50f80-8677-11e9-89fe-b987d4fd900b.PNG)
+
+
+ ### Hue(Hadoop User Interface):
+
+* Hue is ano pen-source Web interface  that supports Apache Hadoop and its ecosystem, licensed under the Apache v2 license
+* Hue is an open source Analytics Workbench for browsing, querying and visualizing data.
+
+> # Result
 ![cloudera-installion-5](https://user-images.githubusercontent.com/15259752/58867460-b2c50f80-8677-11e9-9f9b-4b7eb1b017b3.PNG)
