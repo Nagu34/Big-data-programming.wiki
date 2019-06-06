@@ -36,6 +36,23 @@ Welcome to the Big-data Programming.
 
 1. Counting the frequency of words in the given input with MapReduce algorithm.
 
+![Capturelogic1](https://user-images.githubusercontent.com/15259752/59008061-26415b00-87f7-11e9-92bc-3956150bf191.PNG)
+![Capture1](https://user-images.githubusercontent.com/15259752/59008055-26415b00-87f7-11e9-8f6d-e470e1a41139.PNG)
+![Capture2](https://user-images.githubusercontent.com/15259752/59008056-26415b00-87f7-11e9-8911-accae78b8b10.PNG)
+![Capture3](https://user-images.githubusercontent.com/15259752/59008057-26415b00-87f7-11e9-8d50-5ce83561e139.PNG)
+
+![Capturewinput](https://user-images.githubusercontent.com/15259752/59008053-25a8c480-87f7-11e9-858f-37373cbdaf9e.PNG)
+![Capturewoutput](https://user-images.githubusercontent.com/15259752/59008054-25a8c480-87f7-11e9-8e1b-2fb31c80ff23.PNG)
 2. Counting the frequency of odd number and even numbers in the given input   with MapReduce algorithm
 
+![Capturelogic2](https://user-images.githubusercontent.com/15259752/59008062-26415b00-87f7-11e9-88bc-759b2e2681f7.PNG)
+![Capture4](https://user-images.githubusercontent.com/15259752/59008058-26415b00-87f7-11e9-9f54-654f7f454768.PNG)
+![Capture5](https://user-images.githubusercontent.com/15259752/59008059-26415b00-87f7-11e9-8089-0b5198430eaf.PNG)
+![Capture6](https://user-images.githubusercontent.com/15259752/59008060-26415b00-87f7-11e9-9b90-de685c56990e.PNG)
+
+
+
+
+![Captureoinput](https://user-images.githubusercontent.com/15259752/59008051-25a8c480-87f7-11e9-8406-fbdd73443c64.PNG)
+![Captureooutput](https://user-images.githubusercontent.com/15259752/59008052-25a8c480-87f7-11e9-9f65-4400da4d191b.PNG)
 3. Count the frequency of characters in the given input with MapReduce algorithm
