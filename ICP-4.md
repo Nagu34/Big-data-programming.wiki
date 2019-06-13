@@ -18,5 +18,12 @@ WElcome to Icp-4
 ### **1.In real life what is the total amount of petrol in volume sold by every distributor?**
 
 
+> SELECT distributer_name,SUM(vol_OUT) FROM petrol GROUP BY distributer_name;
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/ICP-4/Documentation/hive1.PNG)
+
 ### **2.Which are the top 10 distributors ID’s for selling petrol and also
 display the amount of petrol sold in volume by them individually?**
+
+>SELECT distributer_name,SUM(vol_OUT) FROM petrol GROUP BY distributer_name;
+
