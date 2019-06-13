@@ -13,7 +13,7 @@ WElcome to Icp-4
 
 ![](http://sungsoo.github.com/images/hive_architecture.png)
 
-> InClass Exercise.
+> ## **1. InClass Exercise.**
 
 ### **1.In real life what is the total amount of petrol in volume sold by every distributor?**
 
@@ -39,7 +39,7 @@ WElcome to Icp-4
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/ICP-4/Documentation/hive4.PNG)
 
-> 2. InClass Excercise.
+> ## **2.InClass Excercise.**
 
 ### **1) Using the dataset list the total number of medals won by each country in swimming.**
 
