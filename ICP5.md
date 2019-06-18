@@ -1,4 +1,4 @@
-                                                      Welcome to ICP5
+                                             Welcome to ICP5
 
 > ## Introduction:
 
