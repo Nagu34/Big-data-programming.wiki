@@ -1,6 +1,17 @@
 Welcome to ICP6
 
+>Introduction.
 
+## Apache Lucene.
+
+* Fast, high performance, scalable search/IR library 
+* Open source 
+* Initially developed by Doug Cutting (Also author of Hadoop) 
+* Indexing and Searching
+* Inverted Index of documents
+* Provides advanced Search options like synonyms,stop words, based on similarity, proximity.
+
+#
 
 ![IMG_0062](https://user-images.githubusercontent.com/15259752/59816811-20fa0b00-92e3-11e9-8dd6-8ccb7a81179e.png)
 ![IMG_0063](https://user-images.githubusercontent.com/15259752/59816812-2192a180-92e3-11e9-82a7-8a97484857ac.png)
