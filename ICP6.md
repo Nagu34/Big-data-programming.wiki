@@ -44,8 +44,12 @@ Dataset: https://github.com/apache/lucene/Solr/blob/master/solr/example/exampled
 
 Execute any queries on the given dataset.
 
+> Query to get the specific director from a dataset.
+
 
 ![IMG_0062](https://user-images.githubusercontent.com/15259752/59816811-20fa0b00-92e3-11e9-8dd6-8ccb7a81179e.png)
+
+> Query to get the specific author from a dataset.
 
 ![IMG_0063](https://user-images.githubusercontent.com/15259752/59816812-2192a180-92e3-11e9-82a7-8a97484857ac.png)
 
