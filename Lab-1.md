@@ -33,7 +33,26 @@ Take the input from the given use case A -> B C D,B -> A C D E,C -> A B D E,D ->
 
 ### **Mapper.**
 
-## **Conclusion.**
+In Mapper phase from the given input, iterate the friends himself/herself and generate the key,value pairs of each friends.
+
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p1.PNG)
+
+## **Reducer.**
+
+In reducer phase the key,value pairs of friends are grouped based on friends with same keys and then reduced to find the mutual friends.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p12.PNG)
+
+
+## **DataSet**
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p12.PNG)
+
+
+
+## **Algorithm**
 
 ![image](https://user-images.githubusercontent.com/15259752/59952462-e35fc400-9441-11e9-9d5a-fc189cf5327f.png)
 
+## **Conclusion**
