@@ -105,39 +105,42 @@ C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic di
 
 3. Pattern recognition is done as follows:
 
-![image](https://user-images.githubusercontent.com/15259752/59972638-768b1d80-9558-11e9-938f-50d46510dcf2.png)
+![image](https://user-images.githubusercontent.com/15259752/59973035-13e95000-955f-11e9-99ea-d9aba003dc17.png)
+
 
 
 4. Nullvalue deletion in the hive table:
 
+![image](https://user-images.githubusercontent.com/15259752/59973066-a12ca480-955f-11e9-8a33-fe61341c269c.png)
 
+5.By selecting the notnull values and creating the rownumber we will delete most of the null values inside the table while doing the table cleaning process:
 
 ![image](https://user-images.githubusercontent.com/15259752/59972641-7ee35880-9558-11e9-8d55-69ebc6cd1e79.png)
  
 
-5.By selecting the notnull values and creating the rownumber we will delete most of the null values inside the table while doing the table cleaning process:
 
-
-![image](https://user-images.githubusercontent.com/15259752/59972644-86a2fd00-9558-11e9-9c47-c00f0f9c5a40.png)
 
 6.By creating the distinct table so that the duplicate values are deleted in the table which is also a cleaning process:
+![image](https://user-images.githubusercontent.com/15259752/59972644-86a2fd00-9558-11e9-9c47-c00f0f9c5a40.png)
+
+
+7.Creating views in a database is always known for hiding certain personal information so that everyone cannot see the hidden view in a database.
 
 ![image](https://user-images.githubusercontent.com/15259752/59972646-8dca0b00-9558-11e9-8b36-974911e1f8f5.png)5 r
 
  
-7.Creating views in a database is always known for hiding certain personal information so that everyone cannot see the hidden view in a database.
- 
-
-![image](https://user-images.githubusercontent.com/15259752/59972648-94588280-9558-11e9-8023-6fa3d70657d1.png)
  
 8.AS in the columns in the dataset are similar hence we perform joints as follows:
 1.Equijoin:
 
+![image](https://user-images.githubusercontent.com/15259752/59972648-94588280-9558-11e9-8023-6fa3d70657d1.png)
  
-![image](https://user-images.githubusercontent.com/15259752/59972651-9de1ea80-9558-11e9-97c9-3dba509b963f.png)
 2.Right outer join:
  
+ 
+![image](https://user-images.githubusercontent.com/15259752/59972651-9de1ea80-9558-11e9-97c9-3dba509b963f.png)
 
-![image](https://user-images.githubusercontent.com/15259752/59972662-c4078a80-9558-11e9-8d3a-c81c2602e950.png)
+
+
 
 Thus using the dataset of 9558 rows and 22 column including rowid we have cleaned the dataset and got the output for all important queries that is necessary for the corporate culture.
