@@ -72,27 +72,33 @@ In mapper phase the given input is processed and split into key,value pairs. In 
 ## **Algorithm**
 
 
+![image](https://user-images.githubusercontent.com/15259752/59974460-199c6100-9572-11e9-829d-2de37e9146af.png)
+
+
 
 ## **Conclusion**
 
-a. Create a Hive Table including Complex Data Types:
+## **3. Create a Hive Table including Complex Data Types:**
  
-1.Creating hive table using zomato with complex data types as follows:
+> 1. Creating hive table using zomato with complex data types as follows:
 
  ![image](https://user-images.githubusercontent.com/15259752/59972623-1d22ee80-9558-11e9-98a2-f450eb0b761d.png)
 
 
 
 Here table is created using comples datatypes with serde properties to handle quotes and comma delimiter in zomato dataset.
-2. Creating second table and upload it in the hive as follows:
+
+> 2. Creating second table and upload it in the hive as follows:
+
  ![image](https://user-images.githubusercontent.com/15259752/59972625-29a74700-9558-11e9-9912-9e9804d10467.png)
 
-B.Use built-in functions in your queries:
-1.Max() and row_number() are the 2 built in functions we have used in hive:
+Use built-in functions in your queries:
+> 3. Max() and row_number() are the 2 built in functions we have used in hive:
  
 ![image](https://user-images.githubusercontent.com/15259752/59972626-3166eb80-9558-11e9-8e72-bf159b55fe41.png)
  
-2.The row_number() function is useful while handling sql query in database:
+> 4. The row_number() function is useful while handling sql query in database:
+
  ![image](https://user-images.githubusercontent.com/15259752/59972632-5f4c3000-9558-11e9-948e-78fd7eb7d87d.png)
 
 
@@ -103,34 +109,34 @@ The rowid is column is inserted at the end of the column as follows:
  
 C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box.
 
-3. Pattern recognition is done as follows:
+> 3. Pattern recognition is done as follows:
 
 ![image](https://user-images.githubusercontent.com/15259752/59973035-13e95000-955f-11e9-99ea-d9aba003dc17.png)
 
 
 
-4. Nullvalue deletion in the hive table:
+> 4. Nullvalue deletion in the hive table:
 
 ![image](https://user-images.githubusercontent.com/15259752/59973066-a12ca480-955f-11e9-8a33-fe61341c269c.png)
 
-5.By selecting the notnull values and creating the rownumber we will delete most of the null values inside the table while doing the table cleaning process:
+> 5. By selecting the notnull values and creating the rownumber we will delete most of the null values inside the table while doing the table cleaning process:
 
 ![image](https://user-images.githubusercontent.com/15259752/59972641-7ee35880-9558-11e9-8d55-69ebc6cd1e79.png)
  
 
 
 
-6.By creating the distinct table so that the duplicate values are deleted in the table which is also a cleaning process:
+> 6. By creating the distinct table so that the duplicate values are deleted in the table which is also a cleaning process:
 ![image](https://user-images.githubusercontent.com/15259752/59972644-86a2fd00-9558-11e9-9c47-c00f0f9c5a40.png)
 
 
-7.Creating views in a database is always known for hiding certain personal information so that everyone cannot see the hidden view in a database.
+> 7. Creating views in a database is always known for hiding certain personal information so that everyone cannot see the hidden view in a database.
 
 ![image](https://user-images.githubusercontent.com/15259752/59972646-8dca0b00-9558-11e9-8b36-974911e1f8f5.png)5 r
 
  
  
-8.AS in the columns in the dataset are similar hence we perform joints as follows:
+> 8. AS in the columns in the dataset are similar hence we perform joints as follows:
 1.Equijoin:
 
 ![image](https://user-images.githubusercontent.com/15259752/59972648-94588280-9558-11e9-8023-6fa3d70657d1.png)
