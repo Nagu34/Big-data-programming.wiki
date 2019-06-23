@@ -56,3 +56,21 @@ In reducer phase the key,value pairs of friends are grouped based on friends wit
 ![image](https://user-images.githubusercontent.com/15259752/59952462-e35fc400-9441-11e9-9d5a-fc189cf5327f.png)
 
 ## **Conclusion**
+
+
+### **2. Implement MapReduce algorithm for finding Average and count problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram**
+
+
+## **Workflow**
+
+In mapper phase the given input is processed and split into key,value pairs. In reducer phase grouping the occurrence of similar things and counting at the end of reducer phase.
+
+
+## **Dataset**
+
+
+## **Algorithm**
+
+
+
+## **Conclusion**
