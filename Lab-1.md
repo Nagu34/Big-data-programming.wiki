@@ -106,6 +106,8 @@ Finally, in reducer phase the count, average obtained is processed and shows the
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p22.PNG?raw=true)
 
 ## **3. Create a Hive Table including Complex Data Types:**
+
+
  
 > 1. Creating hive table using zomato with complex data types as follows:
 
@@ -120,6 +122,8 @@ Here table is created using comples datatypes with serde properties to handle qu
  ![image](https://user-images.githubusercontent.com/15259752/59972625-29a74700-9558-11e9-9912-9e9804d10467.png)
 
 Use built-in functions in your queries:
+
+
 > 3. Max() and row_number() are the 2 built in functions we have used in hive:
  
 ![image](https://user-images.githubusercontent.com/15259752/59972626-3166eb80-9558-11e9-8e72-bf159b55fe41.png)
@@ -154,6 +158,7 @@ C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic di
 
 
 > 6. By creating the distinct table so that the duplicate values are deleted in the table which is also a cleaning process:
+
 ![image](https://user-images.githubusercontent.com/15259752/59972644-86a2fd00-9558-11e9-9c47-c00f0f9c5a40.png)
 
 
@@ -164,6 +169,7 @@ C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic di
  
  
 > 8. AS in the columns in the dataset are similar hence we perform joints as follows:
+
 1.Equijoin:
 
 ![image](https://user-images.githubusercontent.com/15259752/59972648-94588280-9558-11e9-8023-6fa3d70657d1.png)
@@ -177,3 +183,64 @@ C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic di
 
 
 Thus using the dataset of 9558 rows and 22 column including rowid we have cleaned the dataset and got the output for all important queries that is necessary for the corporate culture.
+
+
+## **a. Create a Solr Collection including our own Field Types**
+
+## **b. Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box.**
+
+## **c. Implement at least 5 nested queries among the 10.**
+
+## **d. Record the time execution for the queries.**
+
+
+## **Dataset**
+
+A. Zomato Restaurants Data 
+
+https://www.kaggle.com/shrutimehta/zomato-restaurants-data
+
+## **Queries**
+
+> ## 1. Number of rows with data color Green.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s2.PNG?raw=true)
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s21.PNG?raw=true)
+
+> ## 2. Average cost for two people greater than 1000.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s3.PNG?raw=true).
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s31.PNG?raw=true)
+
+> ## 3. Number of rows with delivery yes.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s4.PNG?raw=true)
+
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s41.PNG?raw=true)
+
+> ## 4. Number of rows with range two people 100 to 1000.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s5.PNG?raw=true)
+
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s51.PNG?raw=true)
+
+> ## 5. Number of rows with Juan City.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s7.PNG?raw=true)
+
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s71.PNG?raw=true)
+
+
+> ## 6. Count the Number of rows with delivery yes.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s8.PNG?raw=true)
+
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s81.PNG?raw=true)
+
+
