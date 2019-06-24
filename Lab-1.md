@@ -140,35 +140,35 @@ The rowid is column is inserted at the end of the column as follows:
  
 C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic discussion, most important terms, etc.). Use your innovation to think out of box.
 
-> 3. Pattern recognition is done as follows:
+> 5.  Pattern recognition is done as follows:
 
 ![image](https://user-images.githubusercontent.com/15259752/59973035-13e95000-955f-11e9-99ea-d9aba003dc17.png)
 
 
 
-> 4. Nullvalue deletion in the hive table:
+> 6.  Nullvalue deletion in the hive table:
 
 ![image](https://user-images.githubusercontent.com/15259752/59973066-a12ca480-955f-11e9-8a33-fe61341c269c.png)
 
-> 5. By selecting the notnull values and creating the rownumber we will delete most of the null values inside the table while doing the table cleaning process:
+> 7.  By selecting the notnull values and creating the rownumber we will delete most of the null values inside the table while doing the table cleaning process:
 
 ![image](https://user-images.githubusercontent.com/15259752/59972641-7ee35880-9558-11e9-8d55-69ebc6cd1e79.png)
  
 
 
 
-> 6. By creating the distinct table so that the duplicate values are deleted in the table which is also a cleaning process:
+> 8. By creating the distinct table so that the duplicate values are deleted in the table which is also a cleaning process:
 
 ![image](https://user-images.githubusercontent.com/15259752/59972644-86a2fd00-9558-11e9-9c47-c00f0f9c5a40.png)
 
 
-> 7. Creating views in a database is always known for hiding certain personal information so that everyone cannot see the hidden view in a database.
+> 9. Creating views in a database is always known for hiding certain personal information so that everyone cannot see the hidden view in a database.
 
 ![image](https://user-images.githubusercontent.com/15259752/59972646-8dca0b00-9558-11e9-8b36-974911e1f8f5.png)5 r
 
  
  
-> 8. AS in the columns in the dataset are similar hence we perform joints as follows:
+> 10. AS in the columns in the dataset are similar hence we perform joints as follows:
 
 1.Equijoin:
 
@@ -243,4 +243,36 @@ https://www.kaggle.com/shrutimehta/zomato-restaurants-data
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1s81.PNG?raw=true)
 
+> ## 7. Selecting the rows with Human raced Male super heroes.
 
+![image](https://user-images.githubusercontent.com/15259752/59998279-9b4cc700-9624-11e9-8a8b-5e81bca1077a.png)
+
+### **Elapsed Time: 3msec.**
+
+> ## 8. Selecting the rows with 0<height<150 female super heroes.
+
+![image](https://user-images.githubusercontent.com/15259752/59998291-a273d500-9624-11e9-8d6c-e49375bba7d3.png)
+
+
+### **Elapsed Time: 5msec.**
+
+> ## 9. Selecting the no of rows with Height>200 Human race super heroes
+
+![image](https://user-images.githubusercontent.com/15259752/59998297-a7d11f80-9624-11e9-9147-a2c4ff2e85da.png)
+
+
+### **Elapsed Time: 10msec.**
+
+> ## 10. Selecting the no of rows with the super heroes who are females and having good 
+
+![image](https://user-images.githubusercontent.com/15259752/59998307-ae5f9700-9624-11e9-8955-479a7aa2bec9.png)
+
+
+### **Elapsed Time: 6msec.**
+
+> ## 11. Selecting the rows with the superheroes who are not having hair and from human race
+
+![image](https://user-images.githubusercontent.com/15259752/59998329-b8819580-9624-11e9-8261-167425a1494f.png)
+
+
+### **Elapsed Time: 15msec.**
