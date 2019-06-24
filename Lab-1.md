@@ -45,17 +45,20 @@ In reducer phase the key,value pairs of friends are grouped based on friends wit
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p12.PNG)
 
 
-## **DataSet**
-
-![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p12.PNG)
-
-
 
 ## **Algorithm**
 
 ![image](https://user-images.githubusercontent.com/15259752/59952462-e35fc400-9441-11e9-9d5a-fc189cf5327f.png)
 
 ## **Conclusion**
+
+> ## Input.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab11input1.PNG?raw=true)
+
+> ## Output.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab11output1.PNG?raw=true)
 
 
 ### **2. Implement MapReduce algorithm for finding Average and count problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram**
@@ -65,8 +68,24 @@ In reducer phase the key,value pairs of friends are grouped based on friends wit
 
 In mapper phase the given input is processed and split into key,value pairs. In reducer phase grouping the occurrence of similar things and counting at the end of reducer phase.
 
+### **Mapper**
 
-## **Dataset**
+In mapper phase the input data is processed with “,” delimiter and gives the first part as keys and second part as values which is send over through the next phase for summation.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p23.PNG?raw=true)
+
+### **Combiner**
+
+In combiner phase the key value pairs obtained is processed with summation and counting average which is probably reduces the amount of data that need to be processed by reducer.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p24.PNG?raw=true)
+
+### **Reducer**
+
+Finally, in reducer phase the count, average obtained is processed and shows the output.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p25.PNG?raw=true)
+
 
 
 ## **Algorithm**
@@ -77,6 +96,14 @@ In mapper phase the given input is processed and split into key,value pairs. In 
 
 
 ## **Conclusion**
+
+> ## Input.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p21.PNG?raw=true)
+
+> ## Output.
+
+![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p22.PNG?raw=true)
 
 ## **3. Create a Hive Table including Complex Data Types:**
  
