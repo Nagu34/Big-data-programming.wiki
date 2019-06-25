@@ -60,6 +60,9 @@ In reducer phase the key,value pairs of friends are grouped based on friends wit
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab11output1.PNG?raw=true)
 
+> Contributions.
+
+ For the this program Nagababu chilukuri did the mapper and reducer part and outputs and algorithm representation is by grace sylvia. 
 
 ### **2. Implement MapReduce algorithm for finding Average and count problem and run the MapReduce job on Apache Hadoop. Show your implementation through map-reduce diagram**
 
@@ -104,6 +107,10 @@ Finally, in reducer phase the count, average obtained is processed and shows the
 > ## Output.
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/lab-1/Documentation/lab1p22.PNG?raw=true)
+
+>Contributions.
+
+For this program Nagababu chilukuri did the mapperand combiner part,Grace sylvia did the reducer part and ouputs and Pavan kumar did the algorithm representation.
 
 ## **3. Create a Hive Table including Complex Data Types:**
 
@@ -179,7 +186,9 @@ C.Perform 10 intuitive questions in Dataset (e.g.: pattern recognition, topic di
  
 ![image](https://user-images.githubusercontent.com/15259752/59972651-9de1ea80-9558-11e9-97c9-3dba509b963f.png)
 
+>Contributions.
 
+For this queries everyone in the team distributed equally.
 
 
 Thus using the dataset of 9558 rows and 22 column including rowid we have cleaned the dataset and got the output for all important queries that is necessary for the corporate culture.
@@ -276,3 +285,7 @@ https://www.kaggle.com/shrutimehta/zomato-restaurants-data
 
 
 ### **Elapsed Time: 15msec.**
+
+>Contibutions.
+
+For this solr part first part is shared equally with everyone in the team, final part nested queries is done by pavankumar.Whole wiki page documnetation is done by nagababu chilukuri and documenatation references are provided by the teammates.
