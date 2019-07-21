@@ -69,7 +69,6 @@ In the reducer phase the key, value pairs of friends are grouped based on friend
 
 1. ### **Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.**
 1. ### **Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box.**
-1. ### **Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results**
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/2.PNG)
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/3.PNG)
@@ -83,25 +82,34 @@ In the reducer phase the key, value pairs of friends are grouped based on friend
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/11.PNG)
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/12.PNG)
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/13.PNG)
+
+
+1. ### **Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results**
+
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/14.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/15.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/16.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/17.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/18.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/19.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/10.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/21.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/22.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/23.PNG)
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/24.PNG)
 
-
->Contributions.
-
-For this queries everyone in the team distributed equally.
-
-
-Thus using the dataset of 9558 rows and 22 columns including rowid we have cleaned the dataset and got the output for all important queries that is necessary for the corporate culture.
+![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/listner.PNG)
 
 >Contibutions.
 
