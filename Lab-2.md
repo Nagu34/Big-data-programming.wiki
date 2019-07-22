@@ -1,4 +1,4 @@
-                                                 Welcome to Lab Assignment-2
+                                          Welcome to Lab Assignment-2
 
 
 ### **Team Id: 4**
@@ -92,20 +92,37 @@ In the reducer phase the key, value pairs of friends are grouped based on friend
 
 2. ### **Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results**
 
+> Selecting the highest no of goals with winning country and venue are same.
+
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/14.PNG)
 
+
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/15.PNG)
+
+ 
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/16.PNG)
 
+>Selecting no of times Brazil won the World Cup.
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/17.PNG)
+
+
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/18.PNG)
 
+> Selecting the Argentina WorldCup statistics.
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/19.PNG)
 
+
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/10.PNG)
+
+> Selecting highest no of goals scored by a country greater than 150.
+
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/21.PNG)
 
