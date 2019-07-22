@@ -19,7 +19,7 @@
 
 ## **Introduction.**
 
-This lab assignment deals with the implementation of the MapReduce algorithm for finding Facebook common friends problem and Counting and summing problem statement given and running the MapReduce job on Apache Spark. The second part deals with running the Hive and Solr queries for the given datasets.
+This lab assignment deals with the implementation of the MapReduce algorithm for finding Facebook common friends problem and Counting and summing problem statement given and running the MapReduce job on Apache Spark. The second part deals with running the Spark dataframes.
 
 ## **Objective.**
 
@@ -60,7 +60,7 @@ In the reducer phase the key, value pairs of friends are grouped based on friend
 
 > Contributions.
 
- For this program, Nagababu Chilukuri did the mapper and reducer part and outputs and algorithm representation is by grace Sylvia and Pavan Kumar. 
+ For this program, Nagababu Chilukuri did the mapper and reducer and algorithm part and outputs and representation is by grace Sylvia and Pavan Kumar. 
 
 ## **2.Spark Data Frames:**
 
@@ -80,11 +80,17 @@ In the reducer phase the key, value pairs of friends are grouped based on friend
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/9.PNG)
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/10.PNG)
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/11.PNG)
+
+> Creating RDD and finding the winners and year.
+
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/12.PNG)
+
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/13.PNG)
 
 
-1. ### **Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results**
+2. ### **Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results**
 
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/14.PNG)
@@ -105,12 +111,33 @@ In the reducer phase the key, value pairs of friends are grouped based on friend
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/22.PNG)
 
+
+3. ### **Spark Streaming Task**
+
+**Perform Word-Count on Twitter Streaming Data using Spark.**
+
+## **Approach.**
+ 
+Hook up to Apache Streaming to the incoming Twitter stream data and then filter the stream for keywords and then capture the tweets with specific filter and apply word count on them.
+
+## **WorkFlow**
+
+
+In the listner code the twitter developer credentials to grab the twitter stream data with local host connection.
+
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/23.PNG)
 
+After getting the specific tweet data stream and then count the words with incoming tweets.
+
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/24.PNG)
+
+## **OutPut:**
+
+Here the specific tweets are about Cricket with no of tweet counts.
 
 ![](https://github.com/Nagu34/Big-data-programming/blob/master/Lab-2/Documentation/listner.PNG)
 
 >Contibutions.
 
-For this solr part first part is shared equally with everyone in the team, final part nested queries are done by Pavan Kumar. Whole wiki page documentation is done by Nagababu Chilukuri and documentation references are provided by the teammates.
+For this Spark DataFrame part is done by Nagababu and Grace Sylvia, final part Twitter are done by Pavan Kumar. Whole wiki page documentation is done by Nagababu Chilukuri and documentation references are provided by the teammates.
